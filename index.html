@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le bureau de Massimo</title>
+<meta name="claude:search" content="Portfolio interactif en 3D : un petit bureau stylisé posé sur une île flottante. On tourne autour, on clique sur les objets (PC, robot, console, maillot, étagère) pour ouvrir les sections, on passe du jour à la nuit et on active une musique douce. Style maquette 3D mignonne avec toit en bois, parquet et setup gamer.">
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta property="og:title" content="Le bureau de Massimo · Portfolio 3D">
+<meta property="og:description" content="Massimo Feltrin, chargé de communication et marketing digital. Visitez mon bureau en 3D.">
+<meta property="og:image" content="thumb.png">
+<meta name="description" content="Portfolio 3D interactif de Massimo Feltrin, chargé de communication, marketing digital et data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/examples/jsm/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js"}}</script>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"><div class="day"></div><div class="night"></div></div>
+<canvas id="scene" aria-label="Bureau 3D interactif"></canvas>
+
+<div id="loader">
+  <div class="loader-card">
+    <p class="hello">Bienvenue dans mon bureau</p>
+    <h1>Massimo Feltrin</h1>
+    <p class="role">Chargé de communication et marketing digital</p>
+    <div class="bar"><span id="bar"></span></div>
+    <p class="pct" id="pct">Chargement… 0 %</p>
+    <button id="enter" disabled>Entrer</button>
+    <button id="enter-mute" class="link" disabled>Entrer sans le son</button>
+    <p class="tip">Glissez pour tourner, molette pour zoomer, cliquez sur les objets</p>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <div class="tag"><strong>Massimo Feltrin</strong><span>Communication · Marketing digital · Tech</span></div>
+  <nav>
+    <button data-open="apropos">À propos</button>
+    <button data-open="contact">Contact</button>
+    <button id="cv" class="btn" title="Télécharger mon CV (PDF)">Mon CV</button>
+    <button id="theme" class="icon" aria-label="Passer en mode nuit" title="Jour / nuit">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <button id="sound" class="icon" aria-label="Couper le son" title="Son">
+      <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+      <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>
+    </button>
+  </nav>
+</header>
+
+<div id="hint" hidden>Cliquez sur un objet du bureau</div>
+<div id="tooltip" hidden></div>
+
+<div id="modal" hidden>
+  <div class="backdrop" data-close></div>
+  <article class="card" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="close" data-close aria-label="Fermer">×</button>
+    <p class="kicker" id="m-kicker"></p>
+    <h2 id="m-title"></h2>
+    <div id="m-body"></div>
+  </article>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

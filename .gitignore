@@ -1,0 +1,6 @@
+node_modules/
+dist/
+blender/*.blend
+blender/*.blend1
+blender/*.png
+.DS_Store

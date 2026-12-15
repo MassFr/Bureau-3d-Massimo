@@ -1,0 +1,20 @@
+{
+  "name": "bureau-3d",
+  "version": "1.0.0",
+  "description": "Portfolio 3D interactif de Massimo Feltrin",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "gltfpack": "^0.22.0",
+    "vite": "^5.4.11"
+  },
+  "private": true,
+  "type": "module"
+}

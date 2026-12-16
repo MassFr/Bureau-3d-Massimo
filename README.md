@@ -1,5 +1,7 @@
 # Le bureau de Massimo
 
+**Voir le site : [massfr.github.io/Bureau-3d-Massimo](https://massfr.github.io/Bureau-3d-Massimo/)**
+
 Portfolio interactif en 3D. On tourne autour d'un petit bureau posé sur une île flottante, et on clique sur les objets pour ouvrir les différentes parties : à propos, compétences, diplômes, tech et IA, jeux vidéo, football, contact. Le bouton « Mon CV » télécharge le CV en PDF.
 
 ## Lancer le site en local

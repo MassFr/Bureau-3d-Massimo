@@ -59,7 +59,7 @@ export const SECTIONS = {
     html: `<p>Je m'appelle <b>Massimo Feltrin</b>. Je suis chargé de communication et marketing digital, basé près de Pau.</p>
 <h3>Les domaines où je peux intervenir</h3>
 <div class="chips"><span>Communication interne et externe</span><span>Marketing digital</span><span>Sites web</span><span>Vidéo</span><span>Réseaux sociaux</span><span>Data et analyse</span><span>IA et automatisation</span></div>
-<p>Mon métier, c'est de comprendre un sujet technique et de l'expliquer simplement à ceux qui ne le connaissent pas.</p>
+<p>J'aime particulièrement les sujets techniques : je prends le temps de les comprendre, puis je les explique avec des mots simples.</p>
 <h3>En dehors du travail</h3>
 <div class="chips"><span>Tech et IA</span><span>Industrie</span><span>Football</span><span>Jeux vidéo</span></div>
 <h3>Langues</h3>
@@ -67,9 +67,7 @@ export const SECTIONS = {
   },
   competences: {
     kicker: 'Le PC', title: 'Compétences et outils',
-    html: `<h3>Métier</h3>
-<div class="chips"><span>Communication digitale</span><span>Communication interne</span><span>Sites web</span><span>Vidéo</span><span>Réseaux sociaux</span><span>Génération de leads</span><span>Data et analyse</span></div>
-<h3>Web et marketing</h3>
+    html: `<h3>Web et marketing</h3>
 <div class="chips"><span>UX/UI</span><span>Shopify</span><span>WordPress</span><span>HTML / CSS</span><span>SEO</span><span>SEA</span><span>Google Analytics</span><span>LinkedIn Campaigns</span><span>Mailchimp</span></div>
 <h3>Création</h3>
 <div class="chips"><span>PAO</span><span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>Premiere Pro</span><span>Canva</span><span>CapCut</span></div>
@@ -87,18 +85,19 @@ export const SECTIONS = {
   },
   tech: {
     kicker: 'Le robot', title: 'Tech et IA',
-    html: `<p>Je suis de près ce qui sort en IA et je l'utilise au quotidien : pour écrire, pour automatiser des tâches avec n8n et Zapier, et pour coder avec Claude Code.</p>
-<p>J'ai suivi les formations NVIDIA (Technologies Curriculum et Marketing Guidelines) et le cours CS50 de Harvard pour mieux comprendre ce qu'il y a derrière.</p>`,
+    html: `<p>J'utilise l'IA tous les jours dans mon travail. Je m'en sers pour rédiger, pour automatiser des tâches avec n8n et Zapier, et pour coder avec Claude Code.</p>
+<p>Pour aller plus loin que l'usage, j'ai suivi les formations NVIDIA (Technologies Curriculum et Marketing Guidelines) et le cours CS50 de Harvard.</p>`,
   },
   jeux: {
     kicker: 'La console', title: 'Jeux vidéo',
     html: `<p>Le football et les jeux vidéo sont mes deux passions.</p>
-<p>Les jeux vidéo m'intéressent autant pour le plaisir de jouer que pour ce qu'il y a derrière : la construction d'un univers, la narration, et la façon dont un studio fait vivre une communauté autour d'un titre.</p>
-<p>C'est un secteur où la communication et le marketing comptent beaucoup dans le succès d'un jeu, des bandes-annonces aux réseaux sociaux. C'est aussi ce qui m'a donné l'idée de ce portfolio : un lieu qu'on explore, plutôt qu'une page qu'on fait défiler.</p>`,
+<p>Dans un jeu, je regarde aussi comment il est construit : son univers, son histoire, et la manière dont le studio garde le lien avec ses joueurs après la sortie.</p>
+<p>La communication y joue un grand rôle, des bandes-annonces aux réseaux sociaux. C'est en pensant aux jeux vidéo que j'ai eu l'idée de faire mon portfolio en 3D.</p>`,
   },
   foot: {
     kicker: 'Le maillot', title: 'Football',
-    html: `<p>J'ai joué au foot et je suis la Ligue 1 chaque semaine. Mon club, c'est l'<b>AS Monaco</b>, d'où le maillot rouge et blanc au mur.</p>`,
+    html: `<p>Le football est mon autre passion. J'y ai joué et je suis la Ligue 1 chaque semaine.</p>
+<p>Je supporte l'<b>AS Monaco</b>, d'où le maillot et les fanions rouge et blanc au mur.</p>`,
   },
   contact: {
     kicker: 'Contact', title: 'Me contacter',

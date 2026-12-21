@@ -92,7 +92,9 @@ export const SECTIONS = {
   },
   jeux: {
     kicker: 'La console', title: 'Jeux vidéo',
-    html: `<p>Je joue beaucoup, sur console comme sur PC. C'est aussi ce qui m'a donné envie de faire un portfolio qu'on explore au lieu d'une simple page.</p>`,
+    html: `<p>Le football et les jeux vidéo sont mes deux passions.</p>
+<p>Les jeux vidéo m'intéressent autant pour le plaisir de jouer que pour ce qu'il y a derrière : la construction d'un univers, la narration, et la façon dont un studio fait vivre une communauté autour d'un titre.</p>
+<p>C'est un secteur où la communication et le marketing comptent beaucoup dans le succès d'un jeu, des bandes-annonces aux réseaux sociaux. C'est aussi ce qui m'a donné l'idée de ce portfolio : un lieu qu'on explore, plutôt qu'une page qu'on fait défiler.</p>`,
   },
   foot: {
     kicker: 'Le maillot', title: 'Football',
